@@ -1,0 +1,109 @@
+[
+  {
+    "nome": "Caio",
+    "idade": 22,
+    "cidade": "Fortaleza",
+    "interesses": ["Games", "IA", "Futebol"],
+    "seguidores": 1500,
+    "premium": true
+  },
+
+  {
+    "nome": "Maria",
+    "idade": 25,
+    "cidade": "São Paulo",
+    "interesses": ["Cinema", "Música"],
+    "seguidores": 2300,
+    "premium": false
+  },
+
+  {
+    "nome": "João",
+    "idade": 28,
+    "cidade": "Recife",
+    "interesses": ["Programação", "Games"],
+    "seguidores": 900,
+    "premium": true
+  },
+
+  {
+    "nome": "Ana",
+    "idade": 20,
+    "cidade": "Rio de Janeiro",
+    "interesses": ["Moda", "Instagram", "Fotografia"],
+    "seguidores": 5400,
+    "premium": true
+  },
+
+  {
+    "nome": "Carlos",
+    "idade": 31,
+    "cidade": "Curitiba",
+    "interesses": ["Futebol", "Academia"],
+    "seguidores": 400,
+    "premium": false
+  },
+
+  {
+    "nome": "Fernanda",
+    "idade": 27,
+    "cidade": "Salvador",
+    "interesses": ["Viagem", "Música", "Netflix"],
+    "seguidores": 3100,
+    "premium": true
+  },
+
+  {
+    "nome": "Lucas",
+    "idade": 24,
+    "cidade": "Brasília",
+    "interesses": ["IA", "Cybersegurança", "Tecnologia"],
+    "seguidores": 1800,
+    "premium": false
+  },
+
+  {
+    "nome": "Juliana",
+    "idade": 29,
+    "cidade": "Belo Horizonte",
+    "interesses": ["Livros", "Cinema"],
+    "seguidores": 750,
+    "premium": false
+  },
+
+  {
+    "nome": "Rafael",
+    "idade": 26,
+    "cidade": "Fortaleza",
+    "interesses": ["Games", "Twitch", "Esports"],
+    "seguidores": 8700,
+    "premium": true
+  },
+
+  {
+    "nome": "Patricia",
+    "idade": 33,
+    "cidade": "Manaus",
+    "interesses": ["Culinária", "Viagem"],
+    "seguidores": 1200,
+    "premium": false
+  },
+
+  {
+    "nome": "Gabriel",
+    "idade": 21,
+    "cidade": "Porto Alegre",
+    "interesses": ["Animes", "Games"],
+    "seguidores": 2900,
+    "premium": true
+  },
+
+  {
+    "nome": "Bianca",
+    "idade": 23,
+    "cidade": "Natal",
+    "interesses": ["TikTok", "Dança", "Música"],
+    "seguidores": 6700,
+    "premium": true
+  }
+]
